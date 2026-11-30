@@ -1,4 +1,4 @@
-#Whaddup, I'm RiskC.
+# Whaddup, I'm RiskC.
 
 I am currently developing my backend skills through Boot.Dev.
 Aspiring SWE
