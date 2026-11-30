@@ -1,10 +1,11 @@
 # Whaddup, I'm RiskC.
 
 I am currently developing my backend skills through Boot.Dev.
-Aspiring SWE
+Aspiring SWE/Engineer. 
 
+Check out my repos for projects I've completed. 
 
-Below are all my completed certificates from Boot.Dev Click on them to be redirected to the verification page.
+Below are all my completed certificates from Boot.Dev. Click on them to be redirected to the verification page.
 [![Boot.dev Learn Memory Management in C certificate](https://api.boot.dev/v1/static/certificate/b6963617-fef5-4326-b9db-0281a29dc878)](https://www.boot.dev/certificates/b6963617-fef5-4326-b9db-0281a29dc878)
 [![Boot.dev Build a Static Site Generator in Python certificate](https://api.boot.dev/v1/static/certificate/e466ebbb-057f-4343-a9d2-bc7ede51e6d9)](https://www.boot.dev/certificates/e466ebbb-057f-4343-a9d2-bc7ede51e6d9)
 [![Boot.dev Learn Data Structures and Algorithms in Python certificate](https://api.boot.dev/v1/static/certificate/7598c2ed-6a82-4689-a043-444bb7e68ed2)](https://www.boot.dev/certificates/7598c2ed-6a82-4689-a043-444bb7e68ed2)
