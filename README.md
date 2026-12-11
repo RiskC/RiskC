@@ -1,4 +1,4 @@
-# Whaddup, I'm RiskC.
+# Hi, I'm William
 
 I am currently developing my backend skills through Boot.Dev.
 Aspiring SWE/Engineer. 
